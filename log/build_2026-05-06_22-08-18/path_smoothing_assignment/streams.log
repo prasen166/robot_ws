@@ -1,0 +1,45 @@
+[0.006s] Invoking command in '/home/tihan-0512/robot_ws/build/path_smoothing_assignment': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tihan-0512/robot_ws/src/path_smoothing_assignment -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tihan-0512/robot_ws/install/path_smoothing_assignment
+[0.040s] -- The C compiler identification is GNU 13.3.0
+[0.073s] -- The CXX compiler identification is GNU 13.3.0
+[0.083s] -- Detecting C compiler ABI info
+[0.140s] -- Detecting C compiler ABI info - done
+[0.144s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.145s] -- Detecting C compile features
+[0.145s] -- Detecting C compile features - done
+[0.152s] -- Detecting CXX compiler ABI info
+[0.214s] -- Detecting CXX compiler ABI info - done
+[0.220s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.220s] -- Detecting CXX compile features
+[0.220s] -- Detecting CXX compile features - done
+[0.224s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.323s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.363s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.451s] -- Configuring done (0.4s)
+[0.453s] -- Generating done (0.0s)
+[0.454s] -- Build files have been written to: /home/tihan-0512/robot_ws/build/path_smoothing_assignment
+[0.458s] Invoked command in '/home/tihan-0512/robot_ws/build/path_smoothing_assignment' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tihan-0512/robot_ws/src/path_smoothing_assignment -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tihan-0512/robot_ws/install/path_smoothing_assignment
+[0.458s] Invoking command in '/home/tihan-0512/robot_ws/build/path_smoothing_assignment': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tihan-0512/robot_ws/build/path_smoothing_assignment -- -j32 -l32
+[0.485s] Invoked command in '/home/tihan-0512/robot_ws/build/path_smoothing_assignment' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tihan-0512/robot_ws/build/path_smoothing_assignment -- -j32 -l32
+[0.491s] Invoking command in '/home/tihan-0512/robot_ws/build/path_smoothing_assignment': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tihan-0512/robot_ws/build/path_smoothing_assignment
+[0.496s] -- Install configuration: ""
+[0.497s] -- Execute custom install script
+[0.497s] -- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/path_smoothing_assignment/waypoint_publisher_node
+[0.504s] -- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/path_smoothing_assignment/trajectory_controller_node
+[0.510s] -- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/path_smoothing_assignment/obstacle_publisher
+[0.517s] -- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment//rviz/working_demo.rviz
+[0.522s] -- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/ament_index/resource_index/package_run_dependencies/path_smoothing_assignment
+[0.528s] -- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/ament_index/resource_index/parent_prefix_path/path_smoothing_assignment
+[0.533s] -- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/environment/ament_prefix_path.sh
+[0.538s] -- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/environment/ament_prefix_path.dsv
+[0.543s] -- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/environment/path.sh
+[0.548s] -- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/environment/path.dsv
+[0.553s] -- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/local_setup.bash
+[0.558s] -- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/local_setup.sh
+[0.563s] -- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/local_setup.zsh
+[0.568s] -- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/local_setup.dsv
+[0.573s] -- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/package.dsv
+[0.579s] -- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/ament_index/resource_index/packages/path_smoothing_assignment
+[0.585s] -- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/cmake/path_smoothing_assignmentConfig.cmake
+[0.590s] -- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/cmake/path_smoothing_assignmentConfig-version.cmake
+[0.596s] -- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/package.xml
+[0.603s] Invoked command in '/home/tihan-0512/robot_ws/build/path_smoothing_assignment' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tihan-0512/robot_ws/build/path_smoothing_assignment

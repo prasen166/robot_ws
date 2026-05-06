@@ -1,0 +1,28 @@
+[0.503s] Invoking command in '/home/tihan-0512/robot_ws/build/path_smoothing_assignment': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tihan-0512/robot_ws/build/path_smoothing_assignment/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/tihan-0512/robot_ws/build/path_smoothing_assignment/build --no-deps symlink_data
+[0.676s] running develop
+[0.778s] running egg_info
+[0.779s] creating path_smoothing_assignment.egg-info
+[0.788s] writing path_smoothing_assignment.egg-info/PKG-INFO
+[0.788s] writing dependency_links to path_smoothing_assignment.egg-info/dependency_links.txt
+[0.788s] writing entry points to path_smoothing_assignment.egg-info/entry_points.txt
+[0.788s] writing requirements to path_smoothing_assignment.egg-info/requires.txt
+[0.789s] writing top-level names to path_smoothing_assignment.egg-info/top_level.txt
+[0.789s] writing manifest file 'path_smoothing_assignment.egg-info/SOURCES.txt'
+[0.808s] reading manifest file 'path_smoothing_assignment.egg-info/SOURCES.txt'
+[0.808s] writing manifest file 'path_smoothing_assignment.egg-info/SOURCES.txt'
+[0.818s] running build_ext
+[0.819s] Creating /home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/python3.12/site-packages/path-smoothing-assignment.egg-link (link to .)
+[0.819s] Installing obstacle_publisher script to /home/tihan-0512/robot_ws/install/path_smoothing_assignment/bin
+[0.819s] Installing trajectory_controller_node script to /home/tihan-0512/robot_ws/install/path_smoothing_assignment/bin
+[0.819s] Installing waypoint_publisher_node script to /home/tihan-0512/robot_ws/install/path_smoothing_assignment/bin
+[0.819s] 
+[0.819s] Installed /home/tihan-0512/robot_ws/build/path_smoothing_assignment
+[0.819s] running symlink_data
+[0.819s] creating /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/ament_index
+[0.819s] creating /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/ament_index/resource_index
+[0.820s] creating /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/ament_index/resource_index/packages
+[0.820s] symbolically linking /home/tihan-0512/robot_ws/build/path_smoothing_assignment/resource/path_smoothing_assignment -> /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/ament_index/resource_index/packages
+[0.820s] symbolically linking /home/tihan-0512/robot_ws/build/path_smoothing_assignment/package.xml -> /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment
+[0.820s] creating /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/rviz
+[0.820s] symbolically linking /home/tihan-0512/robot_ws/build/path_smoothing_assignment/rviz/working_demo.rviz -> /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/rviz
+[0.837s] Invoked command in '/home/tihan-0512/robot_ws/build/path_smoothing_assignment' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/tihan-0512/robot_ws/build/path_smoothing_assignment/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/tihan-0512/robot_ws/build/path_smoothing_assignment/build --no-deps symlink_data

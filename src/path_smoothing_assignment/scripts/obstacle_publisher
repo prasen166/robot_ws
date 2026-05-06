@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+import sys
+sys.path.insert(0, '/home/tihan-0512/robot_ws/src/path_smoothing_assignment')
+from path_smoothing_assignment.obstacle_publisher import main
+if __name__ == '__main__':
+    sys.exit(main())

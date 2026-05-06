@@ -1,0 +1,39 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/tihan-0512/robot_ws/build/path_smoothing_assignment
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/path_smoothing_assignment/waypoint_publisher_node
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/path_smoothing_assignment/trajectory_controller_node
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/path_smoothing_assignment/obstacle_publisher
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment//rviz/working_demo.rviz
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/ament_index/resource_index/package_run_dependencies/path_smoothing_assignment
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/ament_index/resource_index/parent_prefix_path/path_smoothing_assignment
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/environment/ament_prefix_path.sh
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/environment/ament_prefix_path.dsv
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/environment/path.sh
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/environment/path.dsv
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/local_setup.bash
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/local_setup.sh
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/local_setup.zsh
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/local_setup.dsv
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/package.dsv
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/ament_index/resource_index/packages/path_smoothing_assignment
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/cmake/path_smoothing_assignmentConfig.cmake
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/cmake/path_smoothing_assignmentConfig-version.cmake
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/package.xml

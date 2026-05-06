@@ -1,0 +1,1 @@
+/home/tihan-0512/robot_ws/build/smooth_nav_bot/ament_cmake_core/smooth_nav_botConfig.cmake

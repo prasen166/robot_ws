@@ -1,0 +1,32 @@
+[0.007s] Invoking command in '/home/tihan-0512/robot_ws/build/path_smoothing_assignment': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tihan-0512/robot_ws/src/path_smoothing_assignment -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tihan-0512/robot_ws/install/path_smoothing_assignment
+[0.040s] -- The C compiler identification is GNU 13.3.0
+[0.070s] -- The CXX compiler identification is GNU 13.3.0
+[0.080s] -- Detecting C compiler ABI info
+[0.141s] -- Detecting C compiler ABI info - done
+[0.146s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.147s] -- Detecting C compile features
+[0.147s] -- Detecting C compile features - done
+[0.153s] -- Detecting CXX compiler ABI info
+[0.212s] -- Detecting CXX compiler ABI info - done
+[0.217s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.217s] -- Detecting CXX compile features
+[0.217s] -- Detecting CXX compile features - done
+[0.221s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.312s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.352s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.454s] [31mCMake Error at /opt/ros/jazzy/share/ament_cmake_core/cmake/symlink_install/ament_cmake_symlink_install_programs.cmake:39 (_install):
+[0.455s]   _install PROGRAMS given unknown argument "trajectory_controller_node".
+[0.455s] Call Stack (most recent call first):
+[0.455s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/symlink_install/install.cmake:34 (ament_cmake_symlink_install_programs)
+[0.455s]   CMakeLists.txt:14 (install)
+[0.455s] 
+[0.455s] [0m
+[0.458s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.537s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.540s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.540s] -- Configured 'flake8' exclude dirs and/or files: 
+[0.540s] -- Added test 'lint_cmake' to check CMake code style
+[0.541s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.542s] -- Added test 'xmllint' to check XML markup files
+[0.543s] -- Configuring incomplete, errors occurred!
+[0.547s] Invoked command in '/home/tihan-0512/robot_ws/build/path_smoothing_assignment' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/tihan-0512/robot_ws/src/path_smoothing_assignment -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tihan-0512/robot_ws/install/path_smoothing_assignment

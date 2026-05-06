@@ -1,0 +1,26 @@
+running develop
+running egg_info
+creating path_smoothing_assignment.egg-info
+writing path_smoothing_assignment.egg-info/PKG-INFO
+writing dependency_links to path_smoothing_assignment.egg-info/dependency_links.txt
+writing entry points to path_smoothing_assignment.egg-info/entry_points.txt
+writing requirements to path_smoothing_assignment.egg-info/requires.txt
+writing top-level names to path_smoothing_assignment.egg-info/top_level.txt
+writing manifest file 'path_smoothing_assignment.egg-info/SOURCES.txt'
+reading manifest file 'path_smoothing_assignment.egg-info/SOURCES.txt'
+writing manifest file 'path_smoothing_assignment.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/python3.12/site-packages/path-smoothing-assignment.egg-link (link to .)
+Installing obstacle_publisher script to /home/tihan-0512/robot_ws/install/path_smoothing_assignment/bin
+Installing trajectory_controller_node script to /home/tihan-0512/robot_ws/install/path_smoothing_assignment/bin
+Installing waypoint_publisher_node script to /home/tihan-0512/robot_ws/install/path_smoothing_assignment/bin
+
+Installed /home/tihan-0512/robot_ws/build/path_smoothing_assignment
+running symlink_data
+creating /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/ament_index
+creating /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/ament_index/resource_index
+creating /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/ament_index/resource_index/packages
+symbolically linking /home/tihan-0512/robot_ws/build/path_smoothing_assignment/resource/path_smoothing_assignment -> /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/ament_index/resource_index/packages
+symbolically linking /home/tihan-0512/robot_ws/build/path_smoothing_assignment/package.xml -> /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment
+creating /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/rviz
+symbolically linking /home/tihan-0512/robot_ws/build/path_smoothing_assignment/rviz/working_demo.rviz -> /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/rviz

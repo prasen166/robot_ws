@@ -1,0 +1,56 @@
+[0.008s] Invoking command in '/home/tihan-0512/robot_ws/build/smooth_nav_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tihan-0512/robot_ws/build/smooth_nav_bot -- -j32 -l32
+[0.046s] Built target ament_cmake_python_symlink_smooth_nav_bot
+[0.161s] running egg_info
+[0.171s] writing smooth_nav_bot.egg-info/PKG-INFO
+[0.171s] writing dependency_links to smooth_nav_bot.egg-info/dependency_links.txt
+[0.171s] writing top-level names to smooth_nav_bot.egg-info/top_level.txt
+[0.201s] reading manifest file 'smooth_nav_bot.egg-info/SOURCES.txt'
+[0.201s] writing manifest file 'smooth_nav_bot.egg-info/SOURCES.txt'
+[0.217s] Built target ament_cmake_python_build_smooth_nav_bot_egg
+[0.225s] Invoked command in '/home/tihan-0512/robot_ws/build/smooth_nav_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/tihan-0512/robot_ws/build/smooth_nav_bot -- -j32 -l32
+[0.232s] Invoking command in '/home/tihan-0512/robot_ws/build/smooth_nav_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tihan-0512/robot_ws/build/smooth_nav_bot
+[0.237s] -- Install configuration: ""
+[0.237s] -- Execute custom install script
+[0.237s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/smooth_nav_bot/environment/pythonpath.sh
+[0.237s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/smooth_nav_bot/environment/pythonpath.dsv
+[0.238s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/lib/python3.12/site-packages/smooth_nav_bot-1.0.0-py3.12.egg-info/PKG-INFO
+[0.238s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/lib/python3.12/site-packages/smooth_nav_bot-1.0.0-py3.12.egg-info/SOURCES.txt
+[0.238s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/lib/python3.12/site-packages/smooth_nav_bot-1.0.0-py3.12.egg-info/dependency_links.txt
+[0.238s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/lib/python3.12/site-packages/smooth_nav_bot-1.0.0-py3.12.egg-info/top_level.txt
+[0.238s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/lib/python3.12/site-packages/smooth_nav_bot/__init__.py
+[0.238s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/lib/python3.12/site-packages/smooth_nav_bot/obstacle_avoidance.py
+[0.238s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/lib/python3.12/site-packages/smooth_nav_bot/path_smoothing.py
+[0.238s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/lib/python3.12/site-packages/smooth_nav_bot/spawn_robot.py
+[0.238s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/lib/python3.12/site-packages/smooth_nav_bot/trajectory_controller.py
+[0.238s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/lib/smooth_nav_bot/path_smoothing.py
+[0.238s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/lib/smooth_nav_bot/trajectory_controller.py
+[0.238s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/lib/smooth_nav_bot/obstacle_avoidance.py
+[0.238s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/lib/smooth_nav_bot/spawn_robot.py
+[0.239s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/smooth_nav_bot//description/camera.xacro
+[0.239s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/smooth_nav_bot//description/colors.xacro
+[0.239s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/smooth_nav_bot//description/gazebo_control.xacro
+[0.239s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/smooth_nav_bot//description/imu.xacro
+[0.239s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/smooth_nav_bot//description/lidar_3d.xacro
+[0.239s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/smooth_nav_bot//description/robot.urdf.xacro
+[0.239s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/smooth_nav_bot//description/robot_core.xacro
+[0.239s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/smooth_nav_bot//launch/robot_sim.launch.py
+[0.239s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/smooth_nav_bot//worlds/nav_world.sdf
+[0.239s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/smooth_nav_bot//config/rviz_config.rviz
+[0.239s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/ament_index/resource_index/package_run_dependencies/smooth_nav_bot
+[0.239s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/ament_index/resource_index/parent_prefix_path/smooth_nav_bot
+[0.240s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/smooth_nav_bot/environment/ament_prefix_path.sh
+[0.240s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/smooth_nav_bot/environment/ament_prefix_path.dsv
+[0.240s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/smooth_nav_bot/environment/path.sh
+[0.240s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/smooth_nav_bot/environment/path.dsv
+[0.240s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/smooth_nav_bot/local_setup.bash
+[0.240s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/smooth_nav_bot/local_setup.sh
+[0.240s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/smooth_nav_bot/local_setup.zsh
+[0.240s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/smooth_nav_bot/local_setup.dsv
+[0.240s] -- Symlinking: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/smooth_nav_bot/package.dsv
+[0.246s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/ament_index/resource_index/packages/smooth_nav_bot
+[0.246s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/smooth_nav_bot/cmake/smooth_nav_botConfig.cmake
+[0.246s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/smooth_nav_bot/cmake/smooth_nav_botConfig-version.cmake
+[0.246s] -- Up-to-date symlink: /home/tihan-0512/robot_ws/install/smooth_nav_bot/share/smooth_nav_bot/package.xml
+[0.265s] Listing '/home/tihan-0512/robot_ws/install/smooth_nav_bot/lib/python3.12/site-packages/smooth_nav_bot'...
+[0.265s] Compiling '/home/tihan-0512/robot_ws/install/smooth_nav_bot/lib/python3.12/site-packages/smooth_nav_bot/spawn_robot.py'...
+[0.269s] Invoked command in '/home/tihan-0512/robot_ws/build/smooth_nav_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/tihan-0512/robot_ws/build/smooth_nav_bot

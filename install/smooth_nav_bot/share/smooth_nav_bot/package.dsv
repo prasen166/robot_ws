@@ -1,0 +1,11 @@
+source;share/smooth_nav_bot/hook/cmake_prefix_path.ps1
+source;share/smooth_nav_bot/hook/cmake_prefix_path.dsv
+source;share/smooth_nav_bot/hook/cmake_prefix_path.sh
+source;share/smooth_nav_bot/hook/pythonpath.ps1
+source;share/smooth_nav_bot/hook/pythonpath.dsv
+source;share/smooth_nav_bot/hook/pythonpath.sh
+source;share/smooth_nav_bot/local_setup.bash
+source;share/smooth_nav_bot/local_setup.dsv
+source;share/smooth_nav_bot/local_setup.ps1
+source;share/smooth_nav_bot/local_setup.sh
+source;share/smooth_nav_bot/local_setup.zsh

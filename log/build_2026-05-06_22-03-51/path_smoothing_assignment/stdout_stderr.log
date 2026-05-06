@@ -1,0 +1,64 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Configuring done (0.6s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/tihan-0512/robot_ws/build/path_smoothing_assignment
+Built target ament_cmake_python_symlink_path_smoothing_assignment
+running egg_info
+creating path_smoothing_assignment.egg-info
+writing path_smoothing_assignment.egg-info/PKG-INFO
+writing dependency_links to path_smoothing_assignment.egg-info/dependency_links.txt
+writing top-level names to path_smoothing_assignment.egg-info/top_level.txt
+writing manifest file 'path_smoothing_assignment.egg-info/SOURCES.txt'
+reading manifest file 'path_smoothing_assignment.egg-info/SOURCES.txt'
+writing manifest file 'path_smoothing_assignment.egg-info/SOURCES.txt'
+Built target ament_cmake_python_build_path_smoothing_assignment_egg
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/environment/pythonpath.sh
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/environment/pythonpath.dsv
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/python3.12/site-packages/path_smoothing_assignment-1.0.0-py3.12.egg-info/PKG-INFO
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/python3.12/site-packages/path_smoothing_assignment-1.0.0-py3.12.egg-info/SOURCES.txt
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/python3.12/site-packages/path_smoothing_assignment-1.0.0-py3.12.egg-info/dependency_links.txt
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/python3.12/site-packages/path_smoothing_assignment-1.0.0-py3.12.egg-info/top_level.txt
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/python3.12/site-packages/path_smoothing_assignment/__init__.py
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/python3.12/site-packages/path_smoothing_assignment/obstacle_publisher.py
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/python3.12/site-packages/path_smoothing_assignment/trajectory_controller.py
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/python3.12/site-packages/path_smoothing_assignment/waypoint_publisher.py
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/path_smoothing_assignment/waypoint_publisher.py
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/path_smoothing_assignment/trajectory_controller.py
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/path_smoothing_assignment/obstacle_publisher.py
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment//rviz/working_demo.rviz
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/ament_index/resource_index/package_run_dependencies/path_smoothing_assignment
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/ament_index/resource_index/parent_prefix_path/path_smoothing_assignment
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/environment/ament_prefix_path.sh
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/environment/ament_prefix_path.dsv
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/environment/path.sh
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/environment/path.dsv
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/local_setup.bash
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/local_setup.sh
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/local_setup.zsh
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/local_setup.dsv
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/package.dsv
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/ament_index/resource_index/packages/path_smoothing_assignment
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/cmake/path_smoothing_assignmentConfig.cmake
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/cmake/path_smoothing_assignmentConfig-version.cmake
+-- Symlinking: /home/tihan-0512/robot_ws/install/path_smoothing_assignment/share/path_smoothing_assignment/package.xml
+Listing '/home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/python3.12/site-packages/path_smoothing_assignment'...
+Compiling '/home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/python3.12/site-packages/path_smoothing_assignment/__init__.py'...
+Compiling '/home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/python3.12/site-packages/path_smoothing_assignment/obstacle_publisher.py'...
+Compiling '/home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/python3.12/site-packages/path_smoothing_assignment/trajectory_controller.py'...
+Compiling '/home/tihan-0512/robot_ws/install/path_smoothing_assignment/lib/python3.12/site-packages/path_smoothing_assignment/waypoint_publisher.py'...
